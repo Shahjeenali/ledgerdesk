@@ -75,6 +75,11 @@ The full UI workflow (register, add client, upload, reconcile, review, audit) wa
 - No rate limiting, refresh tokens, or email verification; roles are self-selected at sign-up (demo only).
 - CSV upload limit: 5,000 rows per file, 2 MB request body.
 
+## Screenshots
+![Reconciliation results](docs/screenshots/reconciliation-results.png)
+![Reviewer approving flagged items](docs/screenshots/review.png)
+![Audit log](docs/screenshots/audit-log.png)
+
 ## AI development experience (Code0)
 I used the Code0 VS Code extension (Copilot as the underlying agent) for understanding and reviewing the codebase.
 

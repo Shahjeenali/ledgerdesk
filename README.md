@@ -81,11 +81,3 @@ I used the Code0 VS Code extension (Copilot as the underlying agent) for underst
 <!-- TODO (yours to complete, in your own words): add 3-5 real activities. For each: the prompt you gave,
      what Code0 answered, what YOU verified independently, and the outcome. -->
 
-### Activity 1: Understanding the login flow
-- **Prompt:** asked Code0 to explain the flow from `POST /api/auth/login` to the JWT response, with files and functions in order.
-- **Result:** it traced route -> controller -> user lookup -> bcrypt compare -> JWT signing -> response correctly.
-- **What I verified:** [confirm you did this] I opened `authRoutes.js`, `authController.js`, `User.js` and checked each claim; the flow was right but several cited line numbers were off (e.g. the auth router mount is `app.js` line 15, not within lines 8-12). It also did not mention that unknown emails skipped `bcrypt.compare`, making them respond faster than wrong passwords, a timing difference that can reveal registered emails.
-- **Outcome:** I fixed it by comparing against a dummy hash for unknown users.
-
-### Activity 2: [your next activity]
-### Activity 3: [your next activity]
